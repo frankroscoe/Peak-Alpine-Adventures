@@ -1,0 +1,16 @@
+# OS junk
+.DS_Store
+Thumbs.db
+
+# Windows ADS metadata
+*:Zone.Identifier
+
+# Node (future-proofing)
+node_modules/
+
+# Build artifacts (future-proofing)
+dist/
+build/
+
+# Zip files
+*.zip
